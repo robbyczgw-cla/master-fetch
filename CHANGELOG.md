@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+### Fixed
+
+- **Focus heading sections**: A matching markdown heading now retains its full
+  section even when child blocks have no direct query-term overlap. Previously,
+  multiplying a zero BM25 score by the heading boost still yielded zero, so the
+  threshold could return the heading without its relevant content.
+
 ## [12.4.1] - 2026-07-24
 
 ### Crawl proxy rotation
