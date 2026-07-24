@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+### Fixed
+
+- `hound --reinstall` now lets pip reinstall dependencies on both POSIX and
+  Windows, repairing missing or broken core dependencies and `[all]` extras.
+
 ## [12.4.1] - 2026-07-24
 
 ### Crawl proxy rotation
