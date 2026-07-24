@@ -2,6 +2,14 @@
 
 ## [Unreleased]
 
+### Fixed
+
+- **`find_similar` BYOK failover**: when the first configured BYOK provider
+  returns no results or is blocked, Hound now tries the remaining configured
+  providers sequentially before falling back to keyless search engines. This
+  matches regular search behavior and prevents an empty `find_similar` response
+  from a single exhausted provider.
+
 ## [12.4.1] - 2026-07-24
 
 ### Crawl proxy rotation
